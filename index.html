@@ -4,11 +4,104 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SimSelect</title>
+  <style>
+    body { margin: 0; color: #172438; font: 1rem/1.5 system-ui, sans-serif; }
+    main { max-width: 44rem; margin: 2rem auto; padding: 0 1rem; }
+    label { display: block; font-weight: bold; margin-bottom: .4rem; }
+    input { box-sizing: border-box; width: 100%; padding: .75rem; font: inherit; }
+    #results > li { margin-bottom: .75rem; }
+    summary { cursor: pointer; }
+    h2 { font-size: 1rem; }
+  </style>
 </head>
 <body>
   <main>
     <h1>SimSelect</h1>
-    <p>Find equipment for nursing simulation scenarios.</p>
+    <label for="search">Search simulation equipment</label>
+    <input id="search" type="search" placeholder="Try newborn or ultrasound" disabled>
+    <p id="search-status" role="status">Loading inventory…</p>
+    <ul id="results"></ul>
   </main>
+
+  <script>
+    const search = document.querySelector("#search");
+    const searchStatus = document.querySelector("#search-status");
+    const results = document.querySelector("#results");
+
+    function renderItem(item) {
+      const row = document.createElement("li");
+      const details = document.createElement("details");
+      const summary = document.createElement("summary");
+      summary.textContent = [item.name, item.category].filter(Boolean).join(" · ");
+      details.append(summary);
+
+      if (item.capabilities?.length) {
+        const capabilities = document.createElement("p");
+        capabilities.textContent = `Capabilities: ${item.capabilities.join(", ")}`;
+        details.append(capabilities);
+      }
+
+      const heading = document.createElement("h2");
+      heading.textContent = "Manual";
+      details.append(heading);
+
+      const manuals = (item.resources ?? []).filter(resource =>
+        resource.type === "manual" &&
+        typeof resource.url === "string" &&
+        /^https?:\/\//i.test(resource.url)
+      );
+
+      if (manuals.length) {
+        const links = document.createElement("ul");
+        for (const manual of manuals) {
+          const entry = document.createElement("li");
+          const link = document.createElement("a");
+          link.href = manual.url;
+          link.textContent = manual.title || `Open the ${item.name} manual`;
+          entry.append(link);
+          links.append(entry);
+        }
+        details.append(links);
+      } else {
+        const message = document.createElement("p");
+        message.textContent = "No manual linked yet.";
+        details.append(message);
+      }
+
+      row.append(details);
+      return row;
+    }
+
+    async function loadInventory() {
+      try {
+        const response = await fetch("./equipment.json");
+        if (!response.ok) throw new Error("Inventory request failed");
+        const inventory = (await response.json()).filter(item => item.active !== false);
+
+        function showResults() {
+          const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+          const matches = inventory.filter(item => {
+            const searchable = [
+              item.name, item.category, item.capabilities, item.contents, item.keywords
+            ].flat().join(" ").toLowerCase();
+            return words.every(word => searchable.includes(word));
+          });
+
+          results.replaceChildren(...matches.map(renderItem));
+          searchStatus.textContent = matches.length
+            ? `${matches.length} ${matches.length === 1 ? "result" : "results"}`
+            : "No equipment found. Try a different name or capability.";
+        }
+
+        search.addEventListener("input", showResults);
+        search.disabled = false;
+        showResults();
+      } catch {
+        searchStatus.textContent = "Could not load inventory. Check that equipment.json is next to index.html.";
+      }
+    }
+
+    loadInventory();
+  </script>
 </body>
 </html>
