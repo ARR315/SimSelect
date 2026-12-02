@@ -1,0 +1,1941 @@
+[
+  {
+    "id": "SIM-001",
+    "name": "Simulation Labs",
+    "category": "Rooms & Fixed Infrastructure",
+    "quantity": 2,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "Both OR functional Headwalls"
+    ],
+    "keywords": [],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-001-01.jpg",
+        "alt": "Simulation Labs: SIM Room I"
+      },
+      {
+        "src": "images/equipment/sim-001-02.jpg",
+        "alt": "Simulation Labs: SIM Room II"
+      }
+    ],
+    "inventoryNotes": "Both have OR-functioning headwalls",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-002",
+    "name": "Gas Machines (in-lab)",
+    "category": "Rooms & Fixed Infrastructure",
+    "quantity": 2,
+    "unit": "Units",
+    "location": "One in each Sim Lab",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "One in each Sim Lab Functional"
+    ],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "GE Datex-Ohmeda Aespire View - Anesthesia Machine - Large 12-inch color ventilator display",
+        "url": "https://www.somatechnology.com/anesthesia-machines/ge-datex-ohmeda-aespire-view/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-002-01.jpg",
+        "alt": "Gas Machines"
+      }
+    ],
+    "inventoryNotes": "Functional",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-003",
+    "name": "Gas Machines (spare)",
+    "category": "Rooms & Fixed Infrastructure",
+    "quantity": 2,
+    "unit": "Units",
+    "location": "Stored",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "Functional",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-004",
+    "name": "Telehealth Room",
+    "category": "Rooms & Fixed Infrastructure",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "Has functional headwall for OR/Gas machine"
+    ],
+    "keywords": [],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-004-01.jpg",
+        "alt": "Telehealth Room"
+      }
+    ],
+    "inventoryNotes": "Has functioning headwall for OR/Gas Machine",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-005",
+    "name": "Control Rooms",
+    "category": "Rooms & Fixed Infrastructure",
+    "quantity": 2,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "One shared for Sim Labs, one for Telehealth",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-006",
+    "name": "Medication Carts",
+    "category": "Rooms & Fixed Infrastructure",
+    "quantity": 2,
+    "unit": "Units",
+    "location": "Sim Labs I & II",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "In sim"
+    ],
+    "keywords": [],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-006-01.jpg",
+        "alt": "Medication Carts"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-007",
+    "name": "Sim Essential",
+    "category": "High-Fidelity Simulators / Manikins",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Sim Lab II",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "On a strecher in Sim lab 2"
+    ],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "SimMan® Essential | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/simulation-training/emergency-care-trauma/simman-essential/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-007-01.jpg",
+        "alt": "Sim Essential"
+      }
+    ],
+    "inventoryNotes": "On a stretcher in Sim Lab II",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-008",
+    "name": "Sim Man 3G Plus",
+    "category": "High-Fidelity Simulators / Manikins",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Sim Lab I",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "SimMan® 3G PLUS | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/simulation-training/emergency-care-trauma/simman-3g/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-008-01.jpg",
+        "alt": "Sim Man 3G Plus"
+      }
+    ],
+    "inventoryNotes": "On OR Table; installed 2/6/25",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-009",
+    "name": "Sim Mom",
+    "category": "High-Fidelity Simulators / Manikins",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Sim Lab II (prior)",
+    "status": "Traded in",
+    "active": false,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "birthing",
+      "childbirth",
+      "labor and delivery",
+      "obstetrics"
+    ],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "Can deliver manually and automatically — TRADED IN 6/2026",
+    "verificationNotes": "Traded in June 2026. The inventory asks staff to confirm the replacement and its location."
+  },
+  {
+    "id": "SIM-010",
+    "name": "MamaAnne (Birthing Simulator)",
+    "category": "High-Fidelity Simulators / Manikins",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "4th Floor",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [
+      "Birthing simulation"
+    ],
+    "contents": [
+      "Birthing simulator – on stretcher"
+    ],
+    "keywords": [
+      "birthing",
+      "childbirth",
+      "labor and delivery",
+      "obstetrics",
+      "maternal"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "MamaAnne | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/simulation-training/obstetrics-pediatrics/mamaanne/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-010-01.jpg",
+        "alt": "MamaAnne"
+      }
+    ],
+    "inventoryNotes": "On a stretcher; location confirmed by handwritten note",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-011",
+    "name": "Sim NewB",
+    "category": "High-Fidelity Simulators / Manikins",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Room 221 (per typed list) / 4th Floor (per handwritten note)",
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "newborn",
+      "neonatal",
+      "infant manikin"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "SimNewB® | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/simulation-training/obstetrics-pediatrics/simnewb/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-011-01.jpg",
+        "alt": "Sim NewB Manikin"
+      }
+    ],
+    "inventoryNotes": "New 2026 — location needs confirmation",
+    "verificationNotes": "The inventory lists Room 221 or the 4th Floor. The Word sheet lists the 4th Floor."
+  },
+  {
+    "id": "SIM-012",
+    "name": "Sim Baby/Child",
+    "category": "High-Fidelity Simulators / Manikins",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Room 221 (per typed list) / 4th Floor (per handwritten note)",
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "pediatric",
+      "young child",
+      "adolescent"
+    ],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "New 2026 — location needs confirmation",
+    "verificationNotes": "The inventory lists Room 221 or the 4th Floor. The Word sheet is titled Sim Adolescent Young Child Manikins and lists the 4th Floor. Confirm equipment identity and location."
+  },
+  {
+    "id": "SIM-013",
+    "name": "Sim Junior",
+    "category": "High-Fidelity Simulators / Manikins",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Room 221 (per typed list) / 4th Floor (per handwritten note)",
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "pediatric",
+      "child",
+      "SimJunior"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "SimJunior® Classic | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/simulation-training/obstetrics-pediatrics/simjunior-classic/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-013-01.jpg",
+        "alt": "Sim Junior Manikins"
+      }
+    ],
+    "inventoryNotes": "New 2026 — location needs confirmation",
+    "verificationNotes": "The inventory lists Room 221 or the 4th Floor. The Word sheet lists the 4th Floor."
+  },
+  {
+    "id": "SIM-014",
+    "name": "PEDI Babies",
+    "category": "High-Fidelity Simulators / Manikins",
+    "quantity": 3,
+    "unit": "Units",
+    "location": "Room 221",
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "pediatric",
+      "infant",
+      "manikin"
+    ],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-014-01.jpg",
+        "alt": "Sim PEDI Mankins"
+      }
+    ],
+    "inventoryNotes": "New 4/2026",
+    "verificationNotes": "The inventory lists 3 in Room 221. The Word sheet lists 4 on the 4th Floor. Confirm whether these describe the same group."
+  },
+  {
+    "id": "SIM-015",
+    "name": "MamaBirthie",
+    "category": "High-Fidelity Simulators / Manikins",
+    "quantity": 2,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "MammaBirthie",
+      "birthing",
+      "childbirth",
+      "labor and delivery",
+      "obstetrics"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "MamaBirthie | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/simulation-training/obstetrics-pediatrics/mamabirthie/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-015-01.jpg",
+        "alt": "MammaBirthie, photo 1 of 2"
+      },
+      {
+        "src": "images/equipment/sim-015-02.jpg",
+        "alt": "MammaBirthie, photo 2 of 2"
+      }
+    ],
+    "inventoryNotes": "Quantity added by hand",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-016",
+    "name": "Hospital Beds",
+    "category": "Beds, Warmers & Carts",
+    "quantity": 18,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "Motorized Hospital Bed",
+      "Functional Headwall",
+      "Oxygen (2), Air (2), Suction (2)",
+      "Computer with simulated EMR information",
+      "Privacy Curtain"
+    ],
+    "keywords": [],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-016-01.jpg",
+        "alt": "Hospital Bed"
+      }
+    ],
+    "inventoryNotes": "All have functional headwalls; each bed has a computer with simulated EMR info",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-017",
+    "name": "Home Health Bed",
+    "category": "Beds, Warmers & Carts",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Telehealth Room",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-018",
+    "name": "Radiant Warmer Bed",
+    "category": "Beds, Warmers & Carts",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "4th Floor",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "newborn",
+      "neonatal",
+      "infant radiant warmer"
+    ],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-018-01.jpg",
+        "alt": "Infant Radiant Warmer Bed"
+      }
+    ],
+    "inventoryNotes": "Originally listed Room 138 (crossed out) — moved to 4th Floor",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-019",
+    "name": "Infant Warmer",
+    "category": "Beds, Warmers & Carts",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Stored",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "newborn",
+      "neonatal"
+    ],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-020",
+    "name": "Stretchers",
+    "category": "Beds, Warmers & Carts",
+    "quantity": 9,
+    "unit": "Units",
+    "location": "1 under Sim Mom, 1 under Sim Essential, 3 in Skills Lab, 4 in Second Skills Lab, 1 in Sim Lab I",
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": "The inventory lists 9. The location breakdown lists 10 positions, including one under the traded-in Sim Mom."
+  },
+  {
+    "id": "SIM-021",
+    "name": "Exam Table",
+    "category": "Beds, Warmers & Carts",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Room 138",
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "May be moving to 4th Floor",
+    "verificationNotes": "The inventory lists Room 138 with a possible move to the 4th Floor."
+  },
+  {
+    "id": "SIM-022",
+    "name": "Massage Table",
+    "category": "Beds, Warmers & Carts",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Room 138",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-023",
+    "name": "OR Table",
+    "category": "Beds, Warmers & Carts",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Sim Lab I",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "operating room",
+      "surgery"
+    ],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-024",
+    "name": "Alaris Pumps",
+    "category": "Monitoring, Pumps & Airway Support Equipment",
+    "quantity": 18,
+    "unit": "Units",
+    "location": "Second Floor, Main skills lab, at each bedspace",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "IV pump",
+      "infusion pump",
+      "Alaris 8100"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Alaris 8100 Infusion Pump | Buy, Rent or Lease",
+        "url": "https://www.medonegroup.com/equipment/pumps/infusion/alaris-8100-infusion-pump-module?ppc_keyword=%2Fpumps%2Finfusion&hsa_acc=4418617465&hsa_cam=626728747&hsa_grp=1151190377522749&hsa_ad=&hsa_src=o&hsa_tgt=dat-2323749106221286:loc-4120&hsa_kw=%2Fpumps%2Finfusion&hsa_mt=b&hsa_net=adwords&hsa_ver=3&msclkid=49a1f4b32cb6181fd3169eca17832c9d&utm_source=bing&utm_medium=cpc&utm_campaign=**LP%20DSA%20%5BNEW%5D&utm_term=%2Fpumps%2Finfusion&utm_content=%2Fpumps%2F"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-024-01.jpg",
+        "alt": "Alaris IV Pump"
+      }
+    ],
+    "inventoryNotes": "Fully functional",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-025",
+    "name": "PCA Pump",
+    "category": "Monitoring, Pumps & Airway Support Equipment",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "patient-controlled analgesia",
+      "pain pump"
+    ],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-025-01.jpg",
+        "alt": "PCA Pump"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-026",
+    "name": "End Tidal CO2 Monitor",
+    "category": "Monitoring, Pumps & Airway Support Equipment",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "EtCO2",
+      "capnography"
+    ],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-027",
+    "name": "Kangaroo Feeding Pumps",
+    "category": "Monitoring, Pumps & Airway Support Equipment",
+    "quantity": 6,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "Kangaroo ePump",
+      "enteral feeding",
+      "tube feeding"
+    ],
+    "resources": [
+      {
+        "type": "video",
+        "title": "Kangaroo™ ePump - Training Videos | Cardinal Health",
+        "url": "https://www.cardinalhealth.com/en/product-solutions/medical/enteral-feeding/resources/kangaroo-epump-enteral-feeding-pump-videos.html"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-027-01.jpg",
+        "alt": "Kangaroo Tube Feeding Pump"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-028",
+    "name": "Glide Scope",
+    "category": "Monitoring, Pumps & Airway Support Equipment",
+    "quantity": 2,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "GlideScope",
+      "airway",
+      "video laryngoscope",
+      "intubation"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "GlideScope Core Intubation System | GlideScope Verathon",
+        "url": "https://www.verathon.com/glidescope-visualization-systems/glidescope-core"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-028-01.jpg",
+        "alt": "Glide Scope"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-029",
+    "name": "Ventilator",
+    "category": "Monitoring, Pumps & Airway Support Equipment",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Second Floor, Cupboard across from mens room",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Puritan Bennett™ 840 Series Ventilator | Medtronic",
+        "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/respiratory/mechanical-ventilation/ventilators/puritan-bennett-840-series-ventilator.html"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-029-01.jpg",
+        "alt": "Ventilator"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-030",
+    "name": "Lumis",
+    "category": "Monitoring, Pumps & Airway Support Equipment",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "AR System - Lumis Corp.",
+        "url": "https://lumiscorp.com/our-platform/ar-system/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-030-01.jpg",
+        "alt": "Lumis"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-031",
+    "name": "Defibrillator",
+    "category": "Monitoring, Pumps & Airway Support Equipment",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "crash cart",
+      "Zoll",
+      "resuscitation"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Defibrillator & Crash Cart",
+        "url": "https://www.zoll.com/en-us/products/emergency-care/monitors-and-defibrillators/r-series-plus"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-031-01.jpg",
+        "alt": "Defibrillator & Crash Cart"
+      }
+    ],
+    "inventoryNotes": "On cart",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-032",
+    "name": "Portable GE Ultrasound Machines",
+    "category": "Ultrasound Equipment",
+    "quantity": 2,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "2 machines",
+      "2 Linear Probes",
+      "2 Phased Array Probes",
+      "1 Curvilinear probes",
+      "2 Small Linear “Hockey Stick” Probes"
+    ],
+    "keywords": [
+      "GE Venue 50",
+      "ultrasound",
+      "sonography",
+      "probe"
+    ],
+    "resources": [
+      {
+        "type": "manual",
+        "title": "Ge Venue 50 Manuals | ManualsLib",
+        "url": "https://www.manualslib.com/products/Ge-Venue-50-11685634.html"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-032-01.jpg",
+        "alt": "Portable Ultrasound Machine, photo 1 of 5"
+      },
+      {
+        "src": "images/equipment/sim-032-02.jpg",
+        "alt": "Portable Ultrasound Machine, photo 2 of 5"
+      },
+      {
+        "src": "images/equipment/sim-032-03.jpg",
+        "alt": "Portable Ultrasound Machine, photo 3 of 5"
+      },
+      {
+        "src": "images/equipment/sim-032-04.jpg",
+        "alt": "Portable Ultrasound Machine, photo 4 of 5"
+      },
+      {
+        "src": "images/equipment/sim-032-05.jpg",
+        "alt": "Portable Ultrasound Machine, photo 5 of 5"
+      }
+    ],
+    "inventoryNotes": "With probes",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-033",
+    "name": "Blue Phantom Ultrasound Simulators",
+    "category": "Ultrasound Equipment",
+    "quantity": 10,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [
+      "Ultrasound guided internal jugular line placement",
+      "Ultrasound guided peripheral IV placement"
+    ],
+    "contents": [],
+    "keywords": [
+      "ultrasound-guided access",
+      "IJ",
+      "peripheral IV",
+      "PICC"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Gen II Ultrasound Central Line Training Model | CAE Blue Phantom – GTSimulators.com",
+        "url": "https://www.gtsimulators.com/collections/cae-blue-phantom-cae-healthcare/products/gen-ii-ultrasound-central-line-training-model-bph660"
+      },
+      {
+        "type": "resource",
+        "title": "Gen II PICC with IV & Arterial Line Vascular Access Ultrasound and X-R – GTSimulators.com",
+        "url": "https://www.gtsimulators.com/collections/cae-blue-phantom-cae-healthcare/products/gen-ii-picc-with-iv-arterial-line-vascular-access-ultrasound-trainer-bpa304-hp"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-033-01.jpg",
+        "alt": "Blue Phantom IJ Access"
+      }
+    ],
+    "inventoryNotes": "2 carotid, 2 arm, 6 block (IV)",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-034",
+    "name": "Carotid and Femoral IV Trainers (CVC)",
+    "category": "Vascular Access & IV Trainers",
+    "quantity": 3,
+    "unit": "Units",
+    "location": "Room 221",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [
+      "Central Line Placement*",
+      "IJ, subclavian, femoral",
+      "*can insert guidewire, cannot dilate"
+    ],
+    "contents": [],
+    "keywords": [
+      "central line",
+      "IJ",
+      "subclavian",
+      "femoral",
+      "guidewire"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Laerdal® IV Torso | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/skills-proficiency/venous-arterial-access/laerdal-iv-torso/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-034-01.jpg",
+        "alt": "Central Line Trainer"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-035",
+    "name": "Arterial Arm Trainers",
+    "category": "Vascular Access & IV Trainers",
+    "quantity": 4,
+    "unit": "Units",
+    "location": null,
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "arterial access",
+      "arterial stick"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Arterial Arm Stick Kit | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/skills-proficiency/venous-arterial-access/arterial-arm-stick-kit/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-035-01.jpg",
+        "alt": "Arterial Arm Trainers"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": "The inventory lists 4 and the Word sheet lists 2."
+  },
+  {
+    "id": "SIM-036",
+    "name": "IV Arm Trainers",
+    "category": "Vascular Access & IV Trainers",
+    "quantity": 3,
+    "unit": "Units",
+    "location": null,
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "Master inventory marks this entry “same thing.”",
+    "verificationNotes": "The inventory labels IV Arm Trainers and Vata IV Trainers as the same equipment. Confirm whether the counts overlap before totaling."
+  },
+  {
+    "id": "SIM-037",
+    "name": "Vata IV Trainers",
+    "category": "Vascular Access & IV Trainers",
+    "quantity": 7,
+    "unit": "Units",
+    "location": null,
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "peripheral IV",
+      "vascular access"
+    ],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "Master inventory marks this entry “same thing.”",
+    "verificationNotes": "The inventory lists 7 and the Word sheet lists 10. Confirm overlap with the 3 IV Arm Trainers. The Vascular Access Limb Trainer may also overlap."
+  },
+  {
+    "id": "SIM-038",
+    "name": "Nurse Anne Manikins (older)",
+    "category": "Nurse Anne / Kelly Manikin Family",
+    "quantity": 10,
+    "unit": "Units",
+    "location": "1 in Room 138, 8 in cupboard, 1 in Skills Lab",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Nursing Anne | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/simulation-training/nursing/nursing-anne/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-038-01.jpg",
+        "alt": "Nurse Anne Manikins (older)"
+      }
+    ],
+    "inventoryNotes": "Part of 19-manikin Nurse Anne/Kelly total",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-039",
+    "name": "Nurse Kelly Manikins (male torso/arms)",
+    "category": "Nurse Anne / Kelly Manikin Family",
+    "quantity": 6,
+    "unit": "Units",
+    "location": "5 in Skills Lab, 1 in cupboard",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Nursing Kelly | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/simulation-training/nursing/nursing-kelly/"
+      }
+    ],
+    "photos": [],
+    "inventoryNotes": "Part of 19-manikin Nurse Anne/Kelly total",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-040",
+    "name": "Nurse Anne Simulators",
+    "category": "Nurse Anne / Kelly Manikin Family",
+    "quantity": 3,
+    "unit": "Units",
+    "location": "Skills Lab",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Nursing Anne Simulator Male | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/simulation-training/nursing/nursing-anne-simulator-male/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-040-01.jpg",
+        "alt": "Nurse Anne Simulators"
+      }
+    ],
+    "inventoryNotes": "Part of 19-manikin Nurse Anne/Kelly total",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-041",
+    "name": "Individual Breast Models",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 28,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "Very old",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-042",
+    "name": "Individual Testicle Models",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 28,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "Very old",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-043",
+    "name": "Foley Catheterization Manikin (Large)",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 8,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "Foley",
+      "urinary catheter",
+      "catheterization"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Male Catheterization Simulator | Life/form® Urinary Catheter Trainer – Nasco Healthcare",
+        "url": "https://shop.nascohealthcare.com/products/lf00855?pr_prod_strat=e5_desc&pr_rec_id=13b022226&pr_rec_pid=4456693891127&pr_ref_pid=4456694022199&pr_seq=uniform"
+      },
+      {
+        "type": "resource",
+        "title": "Female Catheterization Simulator – Nasco Healthcare",
+        "url": "https://shop.nascohealthcare.com/products/lf00856?pr_prod_strat=e5_desc&pr_rec_id=13b022226&pr_rec_pid=4456693956663&pr_ref_pid=4456694022199&pr_seq=uniform"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-043-01.jpg",
+        "alt": "Foley Catheterization Manikin Male (Large)"
+      },
+      {
+        "src": "images/equipment/sim-043-02.jpg",
+        "alt": "Foley Catheterization Manikin Female (Large)"
+      }
+    ],
+    "inventoryNotes": "4 Male, 4 Female",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-044",
+    "name": "Foley Catheterization Trainer (Small)",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 14,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "Foley",
+      "urinary catheter",
+      "catheterization"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Male & Female Catheterization Trainer Set – Nasco Healthcare",
+        "url": "https://shop.nascohealthcare.com/products/160-1933?pr_prod_strat=e5_desc&pr_rec_id=13b022226&pr_rec_pid=4133828067383&pr_ref_pid=4456694022199&pr_seq=uniform"
+      },
+      {
+        "type": "resource",
+        "title": "Female Catheterization Trainer – Urinary Catheterization Training Model | Nasco Healthcare",
+        "url": "https://shop.nascohealthcare.com/collections/urinary-catheterization/products/160-1932"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-044-01.jpg",
+        "alt": "Foley Catheterization Manikin Male (Small)"
+      },
+      {
+        "src": "images/equipment/sim-044-02.jpg",
+        "alt": "Foley Catheterization Manikin Female (Small)"
+      }
+    ],
+    "inventoryNotes": "5 Male, 9 Female",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-045",
+    "name": "GU Models",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 4,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "2 Female (with other accessories), 2 Male"
+    ],
+    "keywords": [
+      "genitourinary",
+      "anatomy"
+    ],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-045-01.jpg",
+        "alt": "GU Models, photo 1 of 2"
+      },
+      {
+        "src": "images/equipment/sim-045-02.jpg",
+        "alt": "GU Models, photo 2 of 2"
+      }
+    ],
+    "inventoryNotes": "2 Female (with other accessories), 2 Male",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-046",
+    "name": "Chester Chest",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "CHESTER CHEST™",
+        "url": "https://vatainc.com/products/chester-chest-with-standard-arm"
+      }
+    ],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-047",
+    "name": "Airway Trainers",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 12,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "airway management",
+      "intubation"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Laerdal Airway Management Trainer | Laerdal Medical",
+        "url": "https://laerdal.com/us/products/skills-proficiency/airway-management-trainers/laerdal-airway-management-trainer/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-047-01.jpg",
+        "alt": "Airway Trainers"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-048",
+    "name": "Cut Away Heads",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 2,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Ambu® Airway Management Trainer (186002000)",
+        "url": "https://www.ambuusa.com/emergency-care-and-training/training-manikins/product/ambu-airway-management-trainer"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-048-01.jpg",
+        "alt": "Cut Away Heads"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-049",
+    "name": "Baby Airway Trainers",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 3,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "infant",
+      "pediatric",
+      "airway",
+      "intubation"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Baby Airway Trainers",
+        "url": "https://laerdal.com/us/products/skills-proficiency/airway-management-trainers/laerdal-infant-airway-management-trainer/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-049-01.jpg",
+        "alt": "Baby Airway Trainers"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-050",
+    "name": "Regional Spinal Trainers",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 11,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-051",
+    "name": "Caudal Back (Child)",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-052",
+    "name": "Epidural Trainers",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 3,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-053",
+    "name": "Pelvic Muscle Model",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-053-01.jpg",
+        "alt": "Pelvic Muscle Model"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-054",
+    "name": "Pelvic Bone Model with Baby",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "birth anatomy",
+      "pelvis",
+      "fetus",
+      "obstetrics"
+    ],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-054-01.jpg",
+        "alt": "Pelvic Bone Model with Baby"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-055",
+    "name": "Abdominal Palpation Model",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [
+      "Leopold Maneuvers, fetal position"
+    ],
+    "contents": [],
+    "keywords": [
+      "Leopold maneuvers",
+      "fetal position",
+      "obstetrics",
+      "palpation"
+    ],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "Leopold Maneuvers, fetal position",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-056",
+    "name": "Abdominal Task Trainers",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 2,
+    "unit": "Units",
+    "location": "Not yet stored",
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Abdominal Examination Trainer (LST) | Limbs & Things US",
+        "url": "https://limbsandthings.com/us/products/60000-abdominal-examination-trainer-light-skin-tone"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-056-01.jpg",
+        "alt": "Abdominal Task Trainers"
+      }
+    ],
+    "inventoryNotes": "4 large, heavy cases — storage location undecided",
+    "verificationNotes": "The inventory says storage is undecided for the four cases."
+  },
+  {
+    "id": "SIM-057",
+    "name": "Stop the Bleed Trainer",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 6,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "bleeding control",
+      "hemorrhage",
+      "trauma"
+    ],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-057-01.jpg",
+        "alt": "Stop the Bleed Trainer"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-058",
+    "name": "Trauma Man",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "Chest",
+      "Bleeding skins",
+      "Neck",
+      "Cric-pads",
+      "Skins"
+    ],
+    "keywords": [
+      "TraumaMan",
+      "trauma",
+      "surgical simulator"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "TraumaMan Surgical Simulator – Simulab Corporation",
+        "url": "https://simulab.com/products/traumaman-surgical-simulator"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-058-01.jpg",
+        "alt": "Trauma Man"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-059",
+    "name": "Trach/NG Torso Trainer",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 1,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "tracheostomy",
+      "nasogastric tube",
+      "NG tube"
+    ],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-059-01.jpg",
+        "alt": "Trach/NG Torso Trainer"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-060",
+    "name": "CPR Manikins",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 3,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "2 adult, 1 baby"
+    ],
+    "keywords": [
+      "resuscitation",
+      "BLS",
+      "chest compressions"
+    ],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-060-01.jpg",
+        "alt": "CPR Manikins, photo 1 of 2"
+      },
+      {
+        "src": "images/equipment/sim-060-02.jpg",
+        "alt": "CPR Manikins, photo 2 of 2"
+      }
+    ],
+    "inventoryNotes": "2 adult, 1 baby",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-061",
+    "name": "SAM (Student Auscultation Manikin)",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 1,
+    "unit": "Units",
+    "location": "Hall cupboard",
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "auscultation",
+      "stethoscope"
+    ],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-061-01.jpg",
+        "alt": "Student Auscultation Manikin (SAM)"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": "The inventory lists 1 and the Word sheet lists 2."
+  },
+  {
+    "id": "SIM-062",
+    "name": "Infrared Stethoscopes",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": 20,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "Used with SAM",
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-063",
+    "name": "Ear Models (Limbs & Things)",
+    "category": "Ear / Eye Models",
+    "quantity": 2,
+    "unit": "Units",
+    "location": "Room 138",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "Ear Examination Simulator from Kyoto Kagaku | Limbs & Things US",
+        "url": "https://limbsandthings.com/us/products/kkmw12-ear-examination-simulator-ii"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-063-01.jpg",
+        "alt": "Ear Simulators"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-064",
+    "name": "Ear Models (older but functional)",
+    "category": "Ear / Eye Models",
+    "quantity": 2,
+    "unit": "Units",
+    "location": "Room 138",
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-065",
+    "name": "Eye Models (Limbs & Things)",
+    "category": "Ear / Eye Models",
+    "quantity": 2,
+    "unit": "Units",
+    "location": "Room 221",
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "KKM82A Eye Examination Simulator | Limbs & Things US",
+        "url": "https://limbsandthings.com/us/products/kkm82a-eye-examination-simulator"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-065-01.jpg",
+        "alt": "Eye Simulators"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": "The inventory lists Room 221 and the Word sheet lists 2nd Floor, Room 138."
+  },
+  {
+    "id": "SIM-066",
+    "name": "MammaCare",
+    "category": "Computer-Based Training Systems",
+    "quantity": 4,
+    "unit": "Computers",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [
+      "breast examination",
+      "breast palpation"
+    ],
+    "resources": [
+      {
+        "type": "resource",
+        "title": "The MammaCare Foundation",
+        "url": "https://www.mammacare.org/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/equipment/sim-066-01.jpg",
+        "alt": "MammaCare"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-067",
+    "name": "OtoSim",
+    "category": "Computer-Based Training Systems",
+    "quantity": 3,
+    "unit": "Computers",
+    "location": null,
+    "status": "Discarded",
+    "active": false,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": "TRASHED 6/2026",
+    "verificationNotes": "Discarded June 2026. The quantity is historical."
+  },
+  {
+    "id": "SIM-068",
+    "name": "Medication Management System (Sim2Grow)",
+    "category": "Computer-Based Training Systems",
+    "quantity": 3,
+    "unit": "Units",
+    "location": null,
+    "status": "Listed",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": null
+  },
+  {
+    "id": "SIM-069",
+    "name": "Vascular Access Limb Trainer",
+    "category": "Vascular Access & IV Trainers",
+    "quantity": null,
+    "unit": "Units",
+    "location": null,
+    "status": "Verify",
+    "active": true,
+    "capabilities": [
+      "Peripheral IV access",
+      "Blood draws"
+    ],
+    "contents": [],
+    "keywords": [
+      "peripheral IV",
+      "venipuncture",
+      "blood draw"
+    ],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": "The Word sheet leaves quantity and location blank. Confirm whether this overlaps with IV Arm Trainers or Vata IV Trainers."
+  },
+  {
+    "id": "SIM-070",
+    "name": "Suture Kits",
+    "category": "Anatomical Models & Task Trainers",
+    "quantity": null,
+    "unit": "Units",
+    "location": null,
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "Two suturing pads",
+      "1 pair of scissors",
+      "1 pair of Kelly (curved) clips",
+      "1 board",
+      "1 string",
+      "2 demo sutures"
+    ],
+    "keywords": [
+      "suturing",
+      "stitches",
+      "wound closure"
+    ],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-070-01.jpg",
+        "alt": "Suture Kits"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": "Listed in the Word equipment sheet. Confirm the entry for the master inventory."
+  },
+  {
+    "id": "SIM-071",
+    "name": "Wall Otoscopes",
+    "category": "Ear / Eye Models",
+    "quantity": null,
+    "unit": "Units",
+    "location": "On wall in sim lab at every bedspace",
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "Otoscope",
+      "Disposable cones",
+      "Ophthalmascope"
+    ],
+    "keywords": [],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-071-01.jpg",
+        "alt": "Wall Otoscopes"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": "Listed in the Word equipment sheet. Confirm the entry for the master inventory."
+  },
+  {
+    "id": "SIM-072",
+    "name": "Portable Otoscopes",
+    "category": "Ear / Eye Models",
+    "quantity": null,
+    "unit": "Units",
+    "location": null,
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": "Listed in the Word equipment sheet. Confirm the entry for the master inventory."
+  },
+  {
+    "id": "SIM-073",
+    "name": "Wall Ophthalmoscopes",
+    "category": "Ear / Eye Models",
+    "quantity": null,
+    "unit": "Units",
+    "location": "On wall in sim lab at every bedspace",
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [
+      "Otoscope",
+      "Disposable cones",
+      "Ophthalmascope"
+    ],
+    "keywords": [],
+    "resources": [],
+    "photos": [
+      {
+        "src": "images/equipment/sim-073-01.jpg",
+        "alt": "Wall Ophthalmoscopes"
+      }
+    ],
+    "inventoryNotes": null,
+    "verificationNotes": "Listed in the Word equipment sheet. Confirm the entry for the master inventory."
+  },
+  {
+    "id": "SIM-074",
+    "name": "Portable Ophthalmoscopes",
+    "category": "Ear / Eye Models",
+    "quantity": null,
+    "unit": "Units",
+    "location": null,
+    "status": "Verify",
+    "active": true,
+    "capabilities": [],
+    "contents": [],
+    "keywords": [],
+    "resources": [],
+    "photos": [],
+    "inventoryNotes": null,
+    "verificationNotes": "Listed in the Word equipment sheet. Confirm the entry for the master inventory."
+  }
+]
