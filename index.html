@@ -3,105 +3,368 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SimSelect</title>
+  <title>SIMSelect | Simulation Equipment Finder</title>
   <style>
-    body { margin: 0; color: #172438; font: 1rem/1.5 system-ui, sans-serif; }
-    main { max-width: 44rem; margin: 2rem auto; padding: 0 1rem; }
-    label { display: block; font-weight: bold; margin-bottom: .4rem; }
-    input { box-sizing: border-box; width: 100%; padding: .75rem; font: inherit; }
-    #results > li { margin-bottom: .75rem; }
-    summary { cursor: pointer; }
-    h2 { font-size: 1rem; }
+    :root {
+      background: #f3f6fa;
+      color: #172b4d;
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    [hidden] { display: none !important; }
+
+    header {
+      background: #172b4d;
+      color: #fff;
+      border-bottom: 4px solid #ffca56;
+    }
+
+    .wrap { width: min(62rem, calc(100% - 2rem)); margin-inline: auto; }
+    header .wrap { padding-block: 1rem; }
+    .brand { display: block; font-size: 1.65rem; }
+    header span { color: #e3eaf3; }
+    main { padding-block: clamp(1rem, 4vw, 3rem); }
+
+    .panel, .card {
+      background: #fff;
+      border: 1px solid #b8c3d0;
+      border-radius: .65rem;
+    }
+
+    .panel { padding: clamp(1rem, 4vw, 2.5rem); }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.65rem); line-height: 1.15; margin: 0 0 .7rem; }
+    h2 { font-size: 1.2rem; margin: 0 0 .35rem; }
+    p { margin: 0 0 1rem; color: #47566b; }
+    label { display: block; font-weight: 700; margin-bottom: .4rem; }
+
+    input, button {
+      font: inherit;
+      border-radius: .35rem;
+      padding: .65rem .9rem;
+    }
+
+    input { width: 100%; border: 1px solid #78889e; }
+
+    button {
+      background: #172b4d;
+      color: #fff;
+      border: 1px solid #172b4d;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:disabled { opacity: .6; cursor: default; }
+    form button { margin-top: .8rem; }
+    .secondary { background: #fff; color: #172b4d; margin-bottom: 1rem; }
+    :focus-visible { outline: 3px solid #2864ae; outline-offset: 3px; }
+    #load-status { margin: .8rem 0 0; }
+    #cards { padding: 0; margin: 0; list-style: none; display: grid; gap: 1rem; }
+
+    .card, .details-grid {
+      display: grid;
+      gap: 1.25rem;
+      align-items: start;
+    }
+
+    .card { grid-template-columns: minmax(8rem, 28%) 1fr; padding: 1rem; }
+    .details-grid { grid-template-columns: minmax(10rem, 38%) 1fr; }
+
+    .photo {
+      background: #e9eff5;
+      border: 1px solid #b8c3d0;
+      border-radius: .4rem;
+      aspect-ratio: 4 / 3;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      padding: .4rem;
+      text-align: center;
+      color: #47566b;
+    }
+
+    .photo img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+    #item-fields section { margin-bottom: 1rem; }
+    #item-fields ul { margin: .3rem 0 0; padding-left: 1.3rem; }
+    dl { border-top: 1px solid #b8c3d0; padding-top: 1rem; }
+    dt { font-weight: 700; }
+    dd { margin: 0 0 .8rem; }
+    a { color: #164e91; overflow-wrap: anywhere; }
+
+    @media (max-width: 34rem) {
+      .card, .details-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <h1>SimSelect</h1>
-    <label for="search">Search simulation equipment</label>
-    <input id="search" type="search" placeholder="Try newborn or ultrasound" disabled>
-    <p id="search-status" role="status">Loading inventory…</p>
-    <ul id="results"></ul>
+  <header>
+    <div class="wrap">
+      <strong class="brand">SIMSelect</strong>
+      <span>Simulation Equipment Finder</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="search-view" class="panel" aria-labelledby="search-heading">
+      <h1 id="search-heading">Find equipment for a simulation</h1>
+      <p>Search by scenario, skill, or simulator capability.</p>
+      <form id="search-form">
+        <label for="query">What are you trying to teach?</label>
+        <input id="query" type="search" placeholder="Try ultrasound or newborn">
+        <button id="find" type="submit" disabled>Find equipment</button>
+      </form>
+      <p id="load-status" role="status">Loading inventory…</p>
+    </section>
+
+    <section id="results-view" class="panel" aria-labelledby="results-heading" hidden>
+      <button id="edit-search" class="secondary" type="button">← Edit search</button>
+      <h1 id="results-heading" tabindex="-1" aria-describedby="result-count">Search results</h1>
+      <p id="result-count"></p>
+      <ul id="cards"></ul>
+    </section>
+
+    <section id="details-view" class="panel" aria-labelledby="item-heading" hidden>
+      <button id="back" class="secondary" type="button">← Back to results</button>
+      <h1 id="item-heading" tabindex="-1"></h1>
+      <p id="item-description"></p>
+      <div class="details-grid">
+        <div id="item-photo"></div>
+        <div id="item-fields"></div>
+      </div>
+    </section>
   </main>
 
-  <script>
-    const search = document.querySelector("#search");
-    const searchStatus = document.querySelector("#search-status");
-    const results = document.querySelector("#results");
+  <script type="module">
+    const byId = id => document.getElementById(id);
+    const searchView = byId("search-view");
+    const resultsView = byId("results-view");
+    const detailsView = byId("details-view");
+    const query = byId("query");
+    const cards = byId("cards");
+    let inventory = [];
+    let selectedButton;
 
-    function renderItem(item) {
-      const row = document.createElement("li");
-      const details = document.createElement("details");
-      const summary = document.createElement("summary");
-      summary.textContent = [item.name, item.category].filter(Boolean).join(" · ");
-      details.append(summary);
+    function element(tag, text) {
+      const node = document.createElement(tag);
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
 
-      if (item.capabilities?.length) {
-        const capabilities = document.createElement("p");
-        capabilities.textContent = `Capabilities: ${item.capabilities.join(", ")}`;
-        details.append(capabilities);
+    function showView(view, focusTarget) {
+      for (const candidate of [searchView, resultsView, detailsView]) {
+        candidate.hidden = candidate !== view;
+      }
+      focusTarget.focus();
+    }
+
+    function photoFor(item) {
+      const fallback = "Equipment photo unavailable";
+      const box = element("div", fallback);
+      box.className = "photo";
+
+      const photo = item.photos?.[0];
+      if (typeof photo?.src === "string" && /^(?:\.\/)?images\//.test(photo.src)) {
+        const image = element("img");
+        image.alt = photo.alt || item.name;
+        image.loading = "lazy";
+        image.addEventListener("error", () => {
+          box.textContent = fallback;
+        });
+        box.replaceChildren(image);
+        image.src = photo.src;
       }
 
-      const heading = document.createElement("h2");
-      heading.textContent = "Manual";
-      details.append(heading);
+      return box;
+    }
 
-      const manuals = (item.resources ?? []).filter(resource =>
-        resource.type === "manual" &&
-        typeof resource.url === "string" &&
-        /^https?:\/\//i.test(resource.url)
+    function addSection(parent, title, entries, fallback, makeContent) {
+      const section = element("section");
+      section.append(element("h2", title));
+
+      if (entries.length === 0) {
+        section.append(element("p", fallback));
+      } else {
+        const list = element("ul");
+        for (const entry of entries) {
+          const row = element("li");
+          row.append(makeContent(entry));
+          list.append(row);
+        }
+        section.append(list);
+      }
+
+      parent.append(section);
+    }
+
+    function resourceLink(resource) {
+      const link = element("a", resource.title || "Open resource");
+      link.href = resource.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.append(" (opens in a new tab)");
+      return link;
+    }
+
+    function openDetails(item, button) {
+      selectedButton = button;
+      byId("item-heading").textContent = item.name;
+      byId("item-description").textContent = item.description || item.category || "";
+      byId("item-photo").replaceChildren(photoFor(item));
+
+      const fields = byId("item-fields");
+      fields.replaceChildren();
+
+      const resources = (item.resources ?? []).filter(resource =>
+        typeof resource?.url === "string" && /^https?:\/\//i.test(resource.url)
       );
 
-      if (manuals.length) {
-        const links = document.createElement("ul");
-        for (const manual of manuals) {
-          const entry = document.createElement("li");
-          const link = document.createElement("a");
-          link.href = manual.url;
-          link.textContent = manual.title || `Open the ${item.name} manual`;
-          entry.append(link);
-          links.append(entry);
-        }
-        details.append(links);
-      } else {
-        const message = document.createElement("p");
-        message.textContent = "No manual linked yet.";
-        details.append(message);
+      addSection(fields, "Capabilities", item.capabilities ?? [], "No capabilities listed.", String);
+
+      if (item.contents?.length) {
+        addSection(fields, "Contents", item.contents, "", String);
       }
 
-      row.append(details);
-      return row;
+      addSection(
+        fields,
+        "Manual",
+        resources.filter(resource => resource.type === "manual"),
+        "No manual linked yet.",
+        resourceLink
+      );
+
+      addSection(
+        fields,
+        "Manufacturer how-to video",
+        resources.filter(resource => resource.type === "video"),
+        "No video linked yet.",
+        resourceLink
+      );
+
+      const otherResources = resources.filter(resource =>
+        !["manual", "video"].includes(resource.type)
+      );
+      if (otherResources.length) {
+        addSection(fields, "Other resources", otherResources, "", resourceLink);
+      }
+
+      const metadata = element("dl");
+      const quantity = item.quantity == null
+        ? "Not listed"
+        : [item.quantity, item.unit].filter(value => value != null && value !== "").join(" ");
+
+      metadata.append(
+        element("dt", "Storage location"),
+        element("dd", item.location || "Not listed"),
+        element("dt", "Quantity on hand"),
+        element("dd", quantity)
+      );
+      fields.append(metadata);
+
+      showView(detailsView, byId("item-heading"));
     }
 
-    async function loadInventory() {
-      try {
-        const response = await fetch("./equipment.json");
-        if (!response.ok) throw new Error("Inventory request failed");
-        const inventory = (await response.json()).filter(item => item.active !== false);
+    const wordForms = new Map([
+      ["monitoring", "monitor"],
+      ["monitors", "monitor"],
+      ["tones", "tone"]
+    ]);
 
-        function showResults() {
-          const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-          const matches = inventory.filter(item => {
-            const searchable = [
-              item.name, item.category, item.capabilities, item.contents, item.keywords
-            ].flat().join(" ").toLowerCase();
-            return words.every(word => searchable.includes(word));
-          });
+    function tokens(value) {
+      const words = String(value).toLowerCase().match(/[a-z0-9]+/g) ?? [];
+      return words.map(word => wordForms.get(word) ?? word);
+    }
 
-          results.replaceChildren(...matches.map(renderItem));
-          searchStatus.textContent = matches.length
-            ? `${matches.length} ${matches.length === 1 ? "result" : "results"}`
-            : "No equipment found. Try a different name or capability.";
+    function includesTerm(words, term) {
+      return words.some(word => word.startsWith(term));
+    }
+
+    byId("search-form").addEventListener("submit", event => {
+      event.preventDefault();
+
+      const searchText = query.value.trim();
+      const terms = tokens(searchText);
+      const matches = [];
+
+      for (const item of inventory) {
+        const fields = [
+          item.name,
+          item.category,
+          item.description,
+          ...(item.capabilities ?? []),
+          ...(item.contents ?? []),
+          ...(item.keywords ?? [])
+        ].filter(Boolean);
+
+        const allWords = tokens(fields.join(" "));
+        if (terms.every(term => includesTerm(allWords, term))) {
+          const matchedFields = fields.filter(field =>
+            terms.some(term => includesTerm(tokens(field), term))
+          );
+          matches.push({ item, matchedFields });
+        }
+      }
+
+      cards.replaceChildren();
+
+      const count = matches.length;
+      const countText = `${count} ${count === 1 ? "match" : "matches"}`;
+      byId("result-count").textContent = count
+        ? `${countText}${searchText ? ` for “${searchText}”` : ""}`
+        : "No equipment found. Try a different scenario, skill, or equipment name.";
+
+      for (const { item, matchedFields } of matches) {
+        const row = element("li");
+        const card = element("article");
+        card.className = "card";
+
+        const info = element("div");
+        info.append(element("h2", item.name));
+
+        if (item.category) info.append(element("p", item.category));
+
+        if (matchedFields.length) {
+          const reason = element("p");
+          reason.append(
+            element("strong", "Why it matched"),
+            element("br"),
+            matchedFields.join(" · ")
+          );
+          info.append(reason);
         }
 
-        search.addEventListener("input", showResults);
-        search.disabled = false;
-        showResults();
-      } catch {
-        searchStatus.textContent = "Could not load inventory. Check that equipment.json is next to index.html.";
-      }
-    }
+        const button = element("button", "View details");
+        button.type = "button";
+        button.setAttribute("aria-label", `View details for ${item.name}`);
+        button.addEventListener("click", () => openDetails(item, button));
+        info.append(button);
 
-    loadInventory();
+        card.append(photoFor(item), info);
+        row.append(card);
+        cards.append(row);
+      }
+
+      showView(resultsView, byId("results-heading"));
+    });
+
+    byId("edit-search").addEventListener("click", () => showView(searchView, query));
+    byId("back").addEventListener("click", () => {
+      showView(resultsView, selectedButton ?? byId("results-heading"));
+    });
+
+    try {
+      const response = await fetch("./equipment.json");
+      if (!response.ok) throw new Error("Inventory request failed");
+
+      const data = await response.json();
+      inventory = data.filter(item => item.active !== false);
+
+      byId("find").disabled = false;
+      byId("load-status").textContent = "";
+    } catch {
+      byId("load-status").textContent =
+        "Could not load the inventory. Check that equipment.json is beside index.html.";
+    }
   </script>
 </body>
 </html>
