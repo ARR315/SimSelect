@@ -1,0 +1,125 @@
+{% extends "admin/base.html" %}
+{% block title %}{{ item.name if item else 'Add equipment' }}{% endblock %}
+{% block content %}
+<p><a href="{{ url_for('admin.dashboard') }}">← All equipment</a></p>
+<h1>{{ item.name if item else 'Add equipment' }}</h1>
+
+{% if errors %}
+<div class="errors" role="alert">
+  <strong>Not saved. Please fix:</strong>
+  <ul>{% for error in errors %}<li>{{ error }}</li>{% endfor %}</ul>
+</div>
+{% endif %}
+
+<form class="panel" method="post"
+      action="{{ url_for('admin.edit', item_id=item.id if item else None) }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+  <div class="grid">
+    <div class="field">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" maxlength="120" required value="{{ form.get('name', '') }}">
+    </div>
+    <div class="field">
+      <label for="category">Category</label>
+      <input id="category" name="category" type="text" maxlength="80" list="categories" value="{{ form.get('category', '') }}">
+      <datalist id="categories">{% for c in categories %}<option value="{{ c }}">{% endfor %}</datalist>
+    </div>
+    <div class="field">
+      <label for="location">Storage location</label>
+      <input id="location" name="location" type="text" maxlength="120" value="{{ form.get('location', '') }}">
+    </div>
+    <div class="field">
+      <label for="quantity">Quantity on hand</label>
+      <input id="quantity" name="quantity" type="number" min="0" max="100000" value="{{ form.get('quantity', '') }}">
+    </div>
+    <div class="field">
+      <label for="unit">Unit</label>
+      <input id="unit" name="unit" type="text" maxlength="30" value="{{ form.get('unit', '') }}">
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="description">Description</label>
+    <textarea id="description" name="description" maxlength="1000">{{ form.get('description', '') }}</textarea>
+  </div>
+
+  <div class="grid">
+    <div class="field">
+      <label for="capabilities">Capabilities (one per line)</label>
+      <textarea id="capabilities" name="capabilities">{{ form.get('capabilities', '') }}</textarea>
+      <p class="hint">What it can simulate.</p>
+    </div>
+    <div class="field">
+      <label for="keywords">Search keywords (one per line)</label>
+      <textarea id="keywords" name="keywords">{{ form.get('keywords', '') }}</textarea>
+      <p class="hint">Words faculty might type to find it.</p>
+    </div>
+    <div class="field">
+      <label for="contents">What comes with it (one per line)</label>
+      <textarea id="contents" name="contents">{{ form.get('contents', '') }}</textarea>
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="links">Links: manuals, how-to videos, and other resources (one per line)</label>
+    <textarea id="links" name="links">{{ form.get('links', '') }}</textarea>
+    <p class="hint">Format: <code>Title | https://address</code></p>
+  </div>
+
+  <div class="field">
+    <label class="check"><input type="checkbox" name="active" {% if form.get('active') %}checked{% endif %}>
+      Show on the public site</label>
+  </div>
+
+  <button type="submit">{{ 'Save changes' if item else 'Add item' }}</button>
+</form>
+
+{% if item %}
+<section class="panel" aria-labelledby="photos-heading">
+  <h2 id="photos-heading">Photos</h2>
+  {% if item.photos %}
+  <ul class="photo-list">
+    {% for photo in item.photos %}
+    <li>
+      <img src="{{ url_for('static', filename=photo.src) }}" alt="">
+      <span class="alt">{{ photo.alt }}{% if loop.first %} <strong>(main photo)</strong>{% endif %}</span>
+      {% if not loop.first %}
+      <form method="post" action="{{ url_for('admin.change_photo', item_id=item.id, index=loop.index0, action='primary') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="secondary" type="submit">Make main</button>
+      </form>
+      {% endif %}
+      <form method="post" action="{{ url_for('admin.change_photo', item_id=item.id, index=loop.index0, action='remove') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="danger" type="submit">Remove</button>
+      </form>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="muted">No photos yet.</p>
+  {% endif %}
+
+  {% if item.photos|length < max_photos %}
+  <form method="post" enctype="multipart/form-data" action="{{ url_for('admin.add_photo', item_id=item.id) }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="field">
+      <label for="photo">Add a photo (JPG, PNG, or WebP, up to 5 MB)</label>
+      <input id="photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required>
+    </div>
+    <div class="field">
+      <label for="alt">Describe the photo in a few words</label>
+      <input id="alt" name="alt" type="text" maxlength="200" required>
+      <p class="hint">Read aloud by screen readers, e.g. "MamaAnne birthing simulator on a stretcher".</p>
+    </div>
+    <button type="submit">Upload photo</button>
+  </form>
+  {% else %}
+  <p class="muted">This item has the maximum of {{ max_photos }} photos. Remove one to add another.</p>
+  {% endif %}
+</section>
+
+<p><a class="button danger" href="{{ url_for('admin.delete', item_id=item.id) }}">Delete this item</a></p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIMSelect | Simulation Equipment Finder</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body
+  data-contact-email="{{ contact_email }}"
+  data-api-equipment="{{ url_for('api_equipment') }}"
+  data-static-base="{{ url_for('static', filename='') }}">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div>
+        <strong class="brand">SIMSelect</strong>
+        <span>Simulation Equipment Finder</span>
+      </div>
+      <a class="button header-button" href="{{ url_for('admin.dashboard') }}">Staff sign in</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="search-view" class="panel" aria-labelledby="search-heading">
+      <h1 id="search-heading" tabindex="-1">Find equipment for a simulation</h1>
+      <p>Search by scenario, skill, or simulator capability.</p>
+      <form id="search-form">
+        <label for="query">What are you trying to teach?</label>
+        <input id="query" type="search" placeholder="Try ultrasound or newborn" autocomplete="off">
+        <button id="find" type="submit" disabled>Find equipment</button>
+      </form>
+      <p id="load-status" role="status">Loading inventory…</p>
+    </section>
+
+    <section id="results-view" class="panel" aria-labelledby="results-heading" hidden>
+      <a id="edit-search" class="button secondary" href="#/">← Edit search</a>
+      <h1 id="results-heading" tabindex="-1" aria-describedby="result-count">Search results</h1>
+      <p id="result-count"></p>
+      <div id="no-results" class="no-results" hidden></div>
+      <ul id="cards"></ul>
+    </section>
+
+    <section id="details-view" class="panel" aria-labelledby="item-heading" hidden>
+      <a id="back" class="button secondary" href="#/">← Back to results</a>
+      <h1 id="item-heading" tabindex="-1"></h1>
+      <p id="item-description"></p>
+      <div class="details-grid">
+        <div id="item-photo" class="photos"></div>
+        <div id="item-fields"></div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

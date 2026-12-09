@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{% block title %}Staff{% endblock %} | SIMSelect admin</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="inner">
+      <a class="brand" href="{{ url_for('admin.dashboard') }}">SIMSelect staff</a>
+      {% if session.get('user') %}
+      <nav aria-label="Staff">
+        <a href="{{ url_for('admin.dashboard') }}">Equipment</a>
+        <a href="{{ url_for('index') }}">View public site</a>
+        <a href="{{ url_for('admin.export') }}">Download backup</a>
+      </nav>
+      <form method="post" action="{{ url_for('admin.logout') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <span>{{ session['user'] }}</span>
+        <button class="link" type="submit">Sign out</button>
+      </form>
+      {% endif %}
+    </div>
+  </header>
+  <main class="page">
+    {% for category, message in get_flashed_messages(with_categories=true) %}
+      <p class="flash {{ category }}" role="{{ 'alert' if category == 'error' else 'status' }}">{{ message }}</p>
+    {% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

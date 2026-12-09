@@ -1,0 +1,14 @@
+{% extends "admin/base.html" %}
+{% block title %}Delete {{ item.name }}{% endblock %}
+{% block content %}
+<section class="panel narrow">
+  <h1>Delete this item?</h1>
+  <p><strong>{{ item.name }}</strong> will be removed from the site. This can't be undone.</p>
+  <p class="hint">If you only want to hide it, cancel and uncheck "Show on the public site" instead.</p>
+  <form method="post" action="{{ url_for('admin.delete', item_id=item.id) }}" class="row">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <button class="danger" type="submit">Yes, delete it</button>
+    <a class="button secondary" href="{{ url_for('admin.edit', item_id=item.id) }}">Cancel</a>
+  </form>
+</section>
+{% endblock %}

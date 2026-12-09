@@ -1,0 +1,39 @@
+{% extends "admin/base.html" %}
+{% block title %}Equipment{% endblock %}
+{% block content %}
+<h1>Equipment</h1>
+
+<form class="toolbar" method="get" action="{{ url_for('admin.dashboard') }}">
+  <div class="field">
+    <label for="q">Find by name</label>
+    <input id="q" name="q" type="search" value="{{ needle }}">
+  </div>
+  <button class="secondary" type="submit">Search</button>
+  <a class="button" href="{{ url_for('admin.edit', item_id=None) }}">+ Add equipment</a>
+</form>
+
+<div class="table-wrap">
+  <table>
+    <caption class="muted">{{ items|length }} item{{ '' if items|length == 1 else 's' }}</caption>
+    <thead>
+      <tr><th>Name</th><th>Category</th><th>Location</th><th>Qty</th><th><span class="sr-only">Actions</span></th></tr>
+    </thead>
+    <tbody>
+      {% for item in items %}
+      <tr>
+        <td>{{ item.name }}{% if not item.active %} <span class="muted">(hidden from public)</span>{% endif %}</td>
+        <td>{{ item.category or '' }}</td>
+        <td>{{ item.location or '' }}</td>
+        <td>{{ item.quantity if item.quantity is not none else '' }}</td>
+        <td class="actions">
+          <a href="{{ url_for('admin.edit', item_id=item.id) }}" aria-label="Edit {{ item.name }}">Edit</a>
+          <a href="{{ url_for('admin.delete', item_id=item.id) }}" aria-label="Delete {{ item.name }}">Delete</a>
+        </td>
+      </tr>
+      {% else %}
+      <tr><td colspan="5">Nothing found.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}
