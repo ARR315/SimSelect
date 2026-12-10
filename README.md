@@ -11,7 +11,7 @@ Built with Python (Flask) and a SQLite database. No other software is needed.
 You need Python 3.9 or newer. In a terminal, open the folder that contains `app.py`, then:
 
 ```
-python -m pip install -r requirements.txt
+pip install flask (if you do not have flask installed)
 (optional) python -m flask --app app create-admin yourname
 python -m flask --app app run
 ```
